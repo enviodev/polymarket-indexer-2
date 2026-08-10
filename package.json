@@ -22,7 +22,7 @@
     "vitest": "4.0.16"
   },
   "dependencies": {
-    "envio": "3.2.1",
+    "envio": "3.6.1",
     "viem": "^2.43.2"
   },
   "type": "module",
