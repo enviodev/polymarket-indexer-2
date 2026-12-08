@@ -70,7 +70,6 @@ pnpm codegen
 
 - [Track Polymarket Trades with HyperSync](https://github.com/enviodev/track-poly-trades) - lightweight HyperSync script for Polymarket trade data
 - [Polymarket Whale Tracker](https://github.com/enviodev/poly-whale-tracker) - track large Polymarket positions with HyperSync
-- [Track Polymarket Trades blog post](https://docs.envio.dev/blog/track-polymarket-trades-hypersync) - step-by-step guide to building a Polymarket trade tracker with HyperSync
 
 ## Documentation
 
