@@ -22,11 +22,11 @@
     "vitest": "4.0.16"
   },
   "dependencies": {
-    "envio": "3.6.1",
+    "envio": "3.20.0",
     "viem": "^2.43.2"
   },
   "type": "module",
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=22.15.0"
   }
 }

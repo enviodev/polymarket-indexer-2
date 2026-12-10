@@ -4,7 +4,6 @@ import { polygon } from "viem/chains";
 
 export const getCollateralDetails = createEffect(
   {
-    rateLimit: false,
     name: "getCollateralDetails",
     input: S.string,
     output: {

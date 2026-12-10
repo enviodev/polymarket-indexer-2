@@ -1,5 +1,5 @@
 import { indexer } from "envio";
-import type { Wallet_t } from "envio";
+import type { Wallet as Wallet_t } from "envio";
 
 indexer.onEvent(
   { contract: "SafeProxyFactory", event: "ProxyCreation" },

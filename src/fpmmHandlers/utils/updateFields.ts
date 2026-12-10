@@ -1,7 +1,7 @@
 import { BigDecimal } from "envio";
 import type { FixedProductMarketMaker } from "envio";
 import { timestampToDay } from "./time";
-import type { Entities } from "envio";
+import type { Entity } from "envio";
 
 function updateVolumes(
   fpmm: Entity<"FixedProductMarketMaker">,

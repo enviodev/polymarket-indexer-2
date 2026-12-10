@@ -1,7 +1,7 @@
 import { indexer, BigDecimal } from "envio";
 import type {
-  Orderbook_t,
-  OrderFilledEvent_t,
+  Orderbook as Orderbook_t,
+  OrderFilledEvent as OrderFilledEvent_t,
 } from "envio";
 import { parseOrderFilled, type Order } from "../fpmmHandlers/utils/pnlUtils";
 import { COLLATERAL_SCALE } from "../conditionalTokensHandlers/constants";

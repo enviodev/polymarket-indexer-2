@@ -4,7 +4,7 @@ import {
   PROXY_WALLET_IMPLEMENTATION,
 } from "../common/constants";
 import { computeProxyWalletAddress } from "../common/utils/computeProxyWalletAddress";
-import type { Wallet_t } from "envio";
+import type { Wallet as Wallet_t } from "envio";
 
 indexer.onEvent(
   { contract: "RelayHub", event: "TransactionRelayed" },

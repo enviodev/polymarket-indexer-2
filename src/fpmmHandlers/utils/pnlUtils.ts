@@ -1,6 +1,8 @@
-import type { TradeType_t } from "generated/src/db/Enums.gen";
+import type { Enum, EvmEvent } from "envio";
 import { COLLATERAL_SCALE } from "../../conditionalTokensHandlers/constants";
-import type { Exchange_OrderFilled_event, FixedProductMarketMaker_FPMMFundingAdded_event } from "envio";
+type TradeType_t = Enum<"TradeType">;
+type Exchange_OrderFilled_event = EvmEvent<"Exchange", "OrderFilled">;
+type FixedProductMarketMaker_FPMMFundingAdded_event = EvmEvent<"FixedProductMarketMaker", "FPMMFundingAdded">;
 
 export const computeFpmmPrice = (
   amounts: readonly [bigint, bigint],

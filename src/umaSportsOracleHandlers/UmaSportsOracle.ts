@@ -1,7 +1,8 @@
 import { indexer } from "envio";
-import type { handlerContext, Market } from "envio";
-import type { Game_t } from "envio";
-import type { MarketType_t } from "generated/src/db/Enums.gen";
+import type { EvmOnEventContext as handlerContext, Market } from "envio";
+import type { Game as Game_t } from "envio";
+import type { Enum } from "envio";
+type MarketType_t = Enum<"MarketType">;
 
 // Helper: fetch existing game, log and return null if missing.
 async function getAndSetGame(

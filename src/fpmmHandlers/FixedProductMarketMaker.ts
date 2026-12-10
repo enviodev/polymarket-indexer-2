@@ -17,7 +17,6 @@ import {
   updateUserPositionWithSell,
 } from "../conditionalTokensHandlers/utils";
 import { computeFpmmPrice, parseFundingAddedSendBack } from "./utils/pnlUtils";
-import type { Entities } from "envio";
 
 indexer.onEvent(
   { contract: "FixedProductMarketMaker", event: "FPMMBuy" },
